@@ -25,6 +25,20 @@ const activeDuels = {};
 const lastFilesCache = {}; // for !myfiles / !getfile / !deletefile
 const lastDrugSearch = {}; // per-user search results for button selection
 // ---------- ENV ----------
+process.on("unhandledRejection", (reason, promise) => {
+  console.error("UNHANDLED REJECTION:", reason);
+});
+
+process.on("uncaughtException", (err) => {
+  console.error("UNCAUGHT EXCEPTION:", err);
+});
+console.log("Env check:", {
+  DISCORD_TOKEN: !!process.env.DISCORD_TOKEN,
+  OPENAI_API_KEY: !!process.env.OPENAI_API_KEY,
+  SUPABASE_URL: !!process.env.SUPABASE_URL,
+  SUPABASE_ANON_KEY: !!process.env.SUPABASE_ANON_KEY,
+});
+
 const DISCORD_TOKEN = process.env.DISCORD_TOKEN;
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 const SUPABASE_URL = process.env.SUPABASE_URL;
