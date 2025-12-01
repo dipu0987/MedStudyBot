@@ -1,0 +1,20 @@
+{
+  "name": "med-study-bot",
+  "version": "1.0.0",
+  "description": "MBBS study bot with notes, clinical questions, theory, exams, stats, leaderboard.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0",
+    "discord.js": "^14.16.3",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
